@@ -58,13 +58,13 @@ function buildIndex() {
   <!-- KEY STATS STRIP -->
   <section class="sec" style="padding-top:40px; padding-bottom:40px; border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
     <div class="wrap">
-      <div style="display:grid; grid-template-columns:repeat(4, 1fr); gap:20px; text-align:center;">
+      <div class="stats-grid">
         <div>
-          <div style="font-family:var(--serif); font-size:clamp(32px, 4vw, 48px); font-weight:600; color:var(--orange)">500+</div>
+          <div style="font-family:var(--serif); font-size:clamp(32px, 4vw, 48px); font-weight:600; color:var(--orange)">50+</div>
           <div style="font-family:var(--mono); font-size:11px; text-transform:uppercase; color:var(--text-dim); letter-spacing:.08em;">Businesses Registered</div>
         </div>
         <div>
-          <div style="font-family:var(--serif); font-size:clamp(32px, 4vw, 48px); font-weight:600; color:var(--orange)">15k+</div>
+          <div style="font-family:var(--serif); font-size:clamp(32px, 4vw, 48px); font-weight:600; color:var(--orange)">1k+</div>
           <div style="font-family:var(--mono); font-size:11px; text-transform:uppercase; color:var(--text-dim); letter-spacing:.08em;">PVC ID Cards Issued</div>
         </div>
         <div>
@@ -247,7 +247,7 @@ function buildIndex() {
 function buildAbout() {
   const head = headPartial({
     title: 'About OMGKHUB | Our Mission, Leadership & Track Record in Ibadan',
-    description: 'Learn about Orange Multimedia Global Konsult (OMGKHUB) — a CAC-registered multi-service enterprise based in Moniya, Ibadan offering branding, printing, CAC filings, ICT training and event services.',
+    description: 'Learn about Orange Multimedia Global Konsult (OMGKHUB), a CAC-registered multi-service enterprise based in Moniya, Ibadan offering branding, printing, CAC filings, ICT training and event services.',
     canonicalPath: 'about.html'
   });
   const header = headerPartial('about');
@@ -1072,7 +1072,7 @@ function buildContact() {
   <!-- GENERAL CONTACT FORM & SERVICE REQUEST -->
   <section class="sec" aria-labelledby="form-h">
     <div class="wrap">
-      <div style="display:grid; grid-template-columns:1fr 1fr; gap:36px;">
+      <div class="two-col-forms">
 
         <!-- GENERAL CONTACT FORM -->
         <div class="form-panel reveal">
@@ -1115,7 +1115,7 @@ function buildContact() {
           <div style="margin-bottom:24px;">
             <div class="eyebrow">Order &amp; Quote</div>
             <h2 style="font-family:var(--serif); font-size:28px; margin-top:6px;">Service Request Form</h2>
-            <p style="font-size:14px; color:var(--text-dim); margin-top:4px;">Separate from general inquiry — book or order specific service lines.</p>
+            <p style="font-size:14px; color:var(--text-dim); margin-top:4px;">Separate from general inquiry: book or order specific service lines.</p>
           </div>
 
           <form name="service-booking" method="POST" data-netlify="true" data-netlify-honeypot="bot-field">

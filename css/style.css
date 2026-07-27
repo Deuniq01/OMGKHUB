@@ -745,3 +745,27 @@
 }
 .code-404{ font-family:var(--mono); font-size:clamp(80px,14vw,180px); font-weight:700; color:var(--orange); line-height:1; }
 
+/* ---- Home stats strip (responsive) ---- */
+.stats-grid{
+  display:grid; grid-template-columns:repeat(4, 1fr); gap:20px; text-align:center;
+}
+@media (max-width:768px){
+  .stats-grid{ grid-template-columns:repeat(2, 1fr); row-gap:32px; }
+}
+@media (max-width:400px){
+  .stats-grid{ grid-template-columns:1fr; row-gap:26px; }
+}
+
+/* ---- Contact page: two forms side by side (responsive) ---- */
+.two-col-forms{
+  display:grid; grid-template-columns:1fr 1fr; gap:36px;
+}
+@media (max-width:900px){
+  .two-col-forms{ grid-template-columns:1fr; }
+}
+
+/* ---- Modal: keep usable on small screens ---- */
+@media (max-width:480px){
+  .modal-content{ padding:24px 20px; max-height:85vh; }
+  .modal-close{ top:14px; right:14px; width:32px; height:32px; }
+}
