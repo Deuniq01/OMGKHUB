@@ -6,7 +6,7 @@ const EMAIL = 'omgkhubng@gmail.com';
 const PHONE = '+234 805 777 7884';
 const WHATSAPP = 'https://wa.me/2348057777884';
 const MAPS_URL = 'https://maps.google.com/?q=Moniya,+Ibadan,+Nigeria';
-const SITE_URL = 'https://www.omgkhub.com';
+const SITE_URL = 'https://omgkhub.ng';
 
 function headPartial({ title, description, canonicalPath = 'index.html' }) {
   return `<!doctype html>
