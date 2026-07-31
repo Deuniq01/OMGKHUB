@@ -114,36 +114,87 @@
     </div>
   </section>
 
-  <section class="sec">
+  <section class="sec pipeline-section" aria-labelledby="pipeline-h">
     <div class="wrap">
       <div class="sec-head">
         <div class="reveal">
           <div class="eyebrow">Delivery Framework</div>
-          <h2>Our 4-step delivery pipeline.</h2>
+          <h2 id="pipeline-h">Track a job from brief to <em>doorstep.</em></h2>
         </div>
         <p class="desc reveal">Designed for optimal efficiency whether you need 1,000 PVC ID cards, a CAC business registration, or event management.</p>
       </div>
 
-      <div class="steps reveal">
-        <div class="step-card">
-          <span class="step-num">01</span>
-          <h3>Discovery &amp; Briefing</h3>
-          <p>We review your exact specifications, quantities, guidelines, and timelines via walk-in consultation, phone, or WhatsApp.</p>
+      <div class="pipeline" id="pipeline">
+        <div class="pipeline-rail" aria-hidden="true">
+          <div class="pipeline-rail-fill" id="pipelineFill"></div>
         </div>
-        <div class="step-card">
-          <span class="step-num">02</span>
-          <h3>Strategy &amp; Drafting</h3>
-          <p>Our team creates preliminary design proofs, document drafts, or registration filings for your explicit review and approval.</p>
+
+        <div class="pipeline-stop" data-stop="0">
+          <div class="pipeline-node">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 5h16v11H8l-4 4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="pipeline-content">
+            <span class="pipeline-status"><span class="pipeline-dot"></span>Status: Brief Received</span>
+            <div class="pipeline-title-row">
+              <span class="pipeline-num">01</span>
+              <h3>Discovery &amp; Briefing</h3>
+            </div>
+            <p>We review your exact specifications, quantities, guidelines, and timelines via walk-in consultation, phone, or WhatsApp.</p>
+            <div class="chip-list">
+              <span class="chip">Walk-in</span><span class="chip">Phone</span><span class="chip">WhatsApp</span>
+            </div>
+          </div>
         </div>
-        <div class="step-card">
-          <span class="step-num">03</span>
-          <h3>Execution &amp; QC</h3>
-          <p>High-volume production, CAC submission, or event prep begins. Every output undergoes strict quality assurance checks.</p>
+
+        <div class="pipeline-stop" data-stop="1">
+          <div class="pipeline-node">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 20l3.5-1 10-10-2.5-2.5-10 10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13 6.5l2.5 2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <div class="pipeline-content">
+            <span class="pipeline-status"><span class="pipeline-dot"></span>Status: Draft in Review</span>
+            <div class="pipeline-title-row">
+              <span class="pipeline-num">02</span>
+              <h3>Strategy &amp; Drafting</h3>
+            </div>
+            <p>Our team creates preliminary design proofs, document drafts, or registration filings for your explicit review and approval.</p>
+            <div class="chip-list">
+              <span class="chip">Design Proofs</span><span class="chip">Document Drafts</span><span class="chip">Registration Filings</span>
+            </div>
+          </div>
         </div>
-        <div class="step-card">
-          <span class="step-num">04</span>
-          <h3>Handover &amp; Dispatch</h3>
-          <p>Completed jobs are handed over at our Ibadan center or dispatched directly to your location via OMGKHUB Direct express logistics.</p>
+
+        <div class="pipeline-stop" data-stop="2">
+          <div class="pipeline-node">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M12 3v2.5M12 18.5V21M3 12h2.5M18.5 12H21M5.6 5.6l1.8 1.8M16.6 16.6l1.8 1.8M5.6 18.4l1.8-1.8M16.6 7.4l1.8-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+          </div>
+          <div class="pipeline-content">
+            <span class="pipeline-status"><span class="pipeline-dot"></span>Status: In Production</span>
+            <div class="pipeline-title-row">
+              <span class="pipeline-num">03</span>
+              <h3>Execution &amp; QC</h3>
+            </div>
+            <p>High-volume production, CAC submission, or event prep begins. Every output undergoes strict quality assurance checks.</p>
+            <div class="chip-list">
+              <span class="chip">Production</span><span class="chip">CAC Submission</span><span class="chip">Event Prep</span><span class="chip">QC Checks</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pipeline-stop" data-stop="3">
+          <div class="pipeline-node">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 8l8-4 8 4-8 4-8-4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M4 8v8l8 4 8-4V8" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 12v8" stroke="currentColor" stroke-width="1.6"/></svg>
+          </div>
+          <div class="pipeline-content">
+            <span class="pipeline-status"><span class="pipeline-dot"></span>Status: Dispatched</span>
+            <div class="pipeline-title-row">
+              <span class="pipeline-num">04</span>
+              <h3>Handover &amp; Dispatch</h3>
+            </div>
+            <p>Completed jobs are handed over at our Ibadan center or dispatched directly to your location via OMGKHUB Direct express logistics.</p>
+            <div class="chip-list">
+              <span class="chip">Ibadan Pickup</span><span class="chip">Direct Delivery</span>
+            </div>
+          </div>
         </div>
       </div>
     </div>

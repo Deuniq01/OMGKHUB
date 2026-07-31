@@ -91,26 +91,32 @@ document.addEventListener('DOMContentLoaded', () => {
     yearSpan.textContent = new Date().getFullYear();
   }
 
-  // ---- Workflow accordion (process section) ----
-  const wfList = document.getElementById('wfList');
-  const wfFill = document.getElementById('wfFill');
-  if (wfList && wfFill) {
-    const wfItems = Array.from(wfList.querySelectorAll('.wf-item'));
-    let highestOpened = 0;
-    const updateFill = () => {
-      const pct = ((highestOpened + 1) / wfItems.length) * 100;
-      wfFill.style.width = pct + '%';
+  // ---- Delivery pipeline (process page): scroll-driven tracking timeline ----
+  const pipeline = document.getElementById('pipeline');
+  const pipelineFill = document.getElementById('pipelineFill');
+  if (pipeline && pipelineFill) {
+    const stops = Array.from(pipeline.querySelectorAll('.pipeline-stop'));
+    const updateFill = (activeCount) => {
+      const pct = (activeCount / stops.length) * 100;
+      pipelineFill.style.height = pct + '%';
     };
-    wfItems.forEach((item, i) => {
-      item.addEventListener('toggle', () => {
-        if (item.open) {
-          wfItems.forEach(other => { if (other !== item) other.open = false; });
-          highestOpened = Math.max(highestOpened, i);
-          updateFill();
-        }
-      });
-    });
-    updateFill();
+    if ('IntersectionObserver' in window && !reduceMotion) {
+      let activeCount = 0;
+      const pObserver = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-active');
+            activeCount += 1;
+            updateFill(activeCount);
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.4, rootMargin: '0px 0px -15% 0px' });
+      stops.forEach(stop => pObserver.observe(stop));
+    } else {
+      stops.forEach(stop => stop.classList.add('is-active'));
+      updateFill(stops.length);
+    }
   }
 
   // ---- Callback & Service Request Modals ----
