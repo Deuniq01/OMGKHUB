@@ -5,7 +5,7 @@ const ROOT_DIR = __dirname;
 const EMAIL = 'omgkhubng@gmail.com';
 const PHONE = '+234 805 777 7884';
 const WHATSAPP = 'https://wa.me/2348057777884';
-const MAPS_URL = 'https://maps.google.com/?q=Moniya,+Ibadan,+Nigeria';
+const MAPS_URL = 'https://maps.google.com/?q=Ibadan,+Nigeria';
 const SITE_URL = 'https://omgkhub.ng';
 
 function headPartial({ title, description, canonicalPath = 'index.html' }) {
@@ -49,7 +49,7 @@ function headPartial({ title, description, canonicalPath = 'index.html' }) {
   "telephone": "+2348057777884",
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Moniya, Ibadan",
+    "addressLocality": "Ibadan",
     "addressRegion": "Oyo State",
     "addressCountry": "NG"
   },
@@ -144,7 +144,7 @@ function footerPartial() {
             <span class="brand-sub" style="color:var(--text-invert-dim)">Orange Multimedia Global Konsult</span>
           </span>
         </a>
-        <p>CAC-registered multi-service business based in Moniya, Ibadan. Professional solutions, exceptional results.</p>
+        <p>CAC-registered multi-service business based in Ibadan, Nigeria. Professional solutions, exceptional results.</p>
         <div class="social-row" aria-label="Social Profiles">
           <a class="social-icon" href="https://tiktok.com/@omgkhub" aria-label="OMGKHUB on TikTok" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg></a>
           <a class="social-icon" href="https://x.com/orangemult" aria-label="OMGKHUB on X" target="_blank" rel="noopener noreferrer"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4l16 16M4 20L20 4"/></svg></a>
@@ -182,7 +182,7 @@ function footerPartial() {
       <div class="foot-col">
         <h4>Contact Info</h4>
         <address style="display:flex; flex-direction:column; gap:10px; font-size:14.5px;">
-          <span>Moniya, Ibadan, Nigeria</span>
+          <span>Ibadan, Nigeria</span>
           <a href="tel:+2348057777884">${PHONE}</a>
           <a href="mailto:${EMAIL}">${EMAIL}</a>
           <a href="${MAPS_URL}" target="_blank" rel="noopener" style="color:var(--orange)">View on Google Maps &rarr;</a>

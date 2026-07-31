@@ -19,7 +19,7 @@ const {
 function buildIndex() {
   const head = headPartial({
     title: 'OMGKHUB | Branding, ID Cards, Print, CAC & ICT Training in Ibadan, Nigeria',
-    description: 'Orange Multimedia Global Konsult (OMGKHUB) is a CAC-registered, multi-service company in Moniya, Ibadan offering corporate branding, plastic ID cards, graphic design, document services, CAC registration, ICT training, event management and OMGKHUB Direct delivery.',
+    description: 'Orange Multimedia Global Konsult (OMGKHUB) is a CAC-registered, multi-service company in Ibadan offering corporate branding, plastic ID cards, graphic design, document services, CAC registration, ICT training, event management and OMGKHUB Direct delivery.',
     canonicalPath: 'index.html'
   });
   const header = headerPartial('home');
@@ -30,7 +30,7 @@ function buildIndex() {
   <section class="hero" id="home" aria-label="Introduction">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow hero-kicker">CAC-Registered / Moniya, Ibadan, Nigeria</div>
+        <div class="eyebrow hero-kicker">CAC-Registered / Ibadan, Nigeria</div>
         <h1>
           <span class="line"><span>Professional Solutions.</span></span>
           <span class="line"><span>Exceptional Results.</span></span>
@@ -87,7 +87,7 @@ function buildIndex() {
           <div class="eyebrow">Capabilities</div>
           <h2 id="serv-h">What we build, print &amp; deliver.</h2>
         </div>
-        <p class="desc reveal">Comprehensive commercial solutions delivered with exact precision from our hub in Moniya, Ibadan.</p>
+        <p class="desc reveal">Comprehensive commercial solutions delivered with exact precision from our hub in Ibadan.</p>
       </div>
 
       <div class="teaser-grid reveal">
@@ -154,7 +154,7 @@ function buildIndex() {
       <div class="testi-grid reveal">
         <div class="testi-card">
           <div class="testi-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-          <p class="testi-quote">"OMGKHUB handled our CAC business registration and printed 120 staff PVC ID cards in under 3 days. Their precision and speed in Moniya are unmatched."</p>
+          <p class="testi-quote">"OMGKHUB handled our CAC business registration and printed 120 staff PVC ID cards in under 3 days. Their precision and speed are unmatched."</p>
           <div class="testi-author">
             <strong>Dr. Olumide Adeleke</strong>
             Director, Horizon Academy Ibadan
@@ -224,7 +224,7 @@ function buildIndex() {
   <section class="cta" aria-labelledby="cta-h">
     <div class="wrap">
       <h2 id="cta-h">Ready to elevate your <em>brand?</em></h2>
-      <p class="cta-sub">Talk directly with our experts in Moniya, Ibadan or submit a service request online today.</p>
+      <p class="cta-sub">Talk directly with our experts in Ibadan or submit a service request online today.</p>
       <div style="display:flex; justify-content:center; gap:16px; flex-wrap:wrap;">
         <a href="${WHATSAPP}" class="btn btn-primary magnetic" data-magnetic>Book on WhatsApp</a>
         <button class="btn btn-secondary magnetic" data-magnetic data-open-modal="serviceModal" style="background:transparent; color:var(--text-invert); border-color:var(--line-invert);">Request a Service Quote</button>
@@ -247,7 +247,7 @@ function buildIndex() {
 function buildAbout() {
   const head = headPartial({
     title: 'About OMGKHUB | Our Mission, Leadership & Track Record in Ibadan',
-    description: 'Learn about Orange Multimedia Global Konsult (OMGKHUB), a CAC-registered multi-service enterprise based in Moniya, Ibadan offering branding, printing, CAC filings, ICT training and event services.',
+    description: 'Learn about Orange Multimedia Global Konsult (OMGKHUB), a CAC-registered multi-service enterprise based in Ibadan offering branding, printing, CAC filings, ICT training and event services.',
     canonicalPath: 'about.html'
   });
   const header = headerPartial('about');
@@ -270,7 +270,7 @@ function buildAbout() {
           <div class="eyebrow">Company Profile</div>
           <h2>Multidisciplinary excellence under one roof.</h2>
         </div>
-        <p class="desc reveal">Operating from our physical center in Moniya, Ibadan, OMGKHUB combines technical skill, high-grade machinery, and business advisory to serve individuals, schools, startups, and established organizations.</p>
+        <p class="desc reveal">Operating from our physical center in Ibadan, OMGKHUB combines technical skill, high-grade machinery, and business advisory to serve individuals, schools, startups, and established organizations.</p>
       </div>
 
       <div class="exec-list reveal">
@@ -345,7 +345,7 @@ function buildAbout() {
     <div class="wrap mini-cta">
       <div>
         <h3>Want to learn more about working with us?</h3>
-        <p>Visit our office in Moniya, Ibadan or speak directly with our team.</p>
+        <p>Visit our office in Ibadan or speak directly with our team.</p>
       </div>
       <a href="contact.html" class="btn btn-primary">Contact Our Team &rarr;</a>
     </div>
@@ -365,7 +365,7 @@ function buildAbout() {
 function buildServices() {
   const head = headPartial({
     title: 'Services | OMGKHUB Branding, PVC ID Cards, CAC, Event Management & Delivery',
-    description: 'Explore the 11 core service lines offered by OMGKHUB in Moniya, Ibadan: Branding, PVC ID Card Printing, Graphic Design, CAC Registration, Gadgets, CV Writing, ICT Training, FinTech Account Support, Event/Hotel Management, and OMGKHUB Direct logistics.',
+    description: 'Explore the 11 core service lines offered by OMGKHUB in Ibadan: Branding, PVC ID Card Printing, Graphic Design, CAC Registration, Gadgets, CV Writing, ICT Training, FinTech Account Support, Event/Hotel Management, and OMGKHUB Direct logistics.',
     canonicalPath: 'services.html'
   });
   const header = headerPartial('services');
@@ -756,7 +756,7 @@ function buildProcess() {
         <div class="step-card">
           <span class="step-num">04</span>
           <h3>Handover &amp; Dispatch</h3>
-          <p>Completed jobs are handed over at our Moniya center or dispatched directly to your location via OMGKHUB Direct express logistics.</p>
+          <p>Completed jobs are handed over at our Ibadan center or dispatched directly to your location via OMGKHUB Direct express logistics.</p>
         </div>
       </div>
     </div>
@@ -766,7 +766,7 @@ function buildProcess() {
     <div class="wrap mini-cta">
       <div>
         <h3>Ready to start step 01?</h3>
-        <p>Contact our project team in Moniya, Ibadan for an immediate consultation.</p>
+        <p>Contact our project team in Ibadan for an immediate consultation.</p>
       </div>
       <a href="contact.html" class="btn btn-primary">Start Your Project &rarr;</a>
     </div>
@@ -785,8 +785,8 @@ function buildProcess() {
 // ==========================================
 function buildWhyUs() {
   const head = headPartial({
-    title: 'Why Choose OMGKHUB | Speed, SLA Guarantees & Moniya Ibadan Hub',
-    description: 'Discover why businesses choose OMGKHUB: 24-48hr CAC turnaround SLA, 99.8% printing accuracy, physical Moniya center, direct WhatsApp communication, and express doorstep delivery.',
+    title: 'Why Choose OMGKHUB | Speed, SLA Guarantees & Ibadan Hub',
+    description: 'Discover why businesses choose OMGKHUB: 24-48hr CAC turnaround SLA, 99.8% printing accuracy, physical Ibadan center, direct WhatsApp communication, and express doorstep delivery.',
     canonicalPath: 'why-us.html'
   });
   const header = headerPartial('why-us');
@@ -833,8 +833,8 @@ function buildWhyUs() {
           <div class="spot-icon">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
           </div>
-          <h3>Physical Hub in Moniya, Ibadan</h3>
-          <p>We are not an anonymous online middleman. You can visit our fully equipped secretariat and production hub in Moniya anytime during office hours.</p>
+          <h3>Physical Hub in Ibadan</h3>
+          <p>We are not an anonymous online middleman. You can visit our fully equipped secretariat and production hub in Ibadan anytime during office hours.</p>
         </div>
 
         <div class="spot-card">
@@ -926,7 +926,7 @@ function buildWork() {
         <a href="index.html">Home</a> <span>/</span> <span>Work</span>
       </div>
       <h1>Featured <em>portfolio &amp; projects.</em></h1>
-      <p class="page-sub">A showcase of design, printing, branding, and technical projects produced at OMGKHUB in Moniya, Ibadan.</p>
+      <p class="page-sub">A showcase of design, printing, branding, and technical projects produced at OMGKHUB in Ibadan.</p>
     </div>
   </section>
 
@@ -1017,8 +1017,8 @@ function buildWork() {
 // ==========================================
 function buildContact() {
   const head = headPartial({
-    title: 'Contact Us | OMGKHUB Moniya, Ibadan, Nigeria',
-    description: 'Get in touch with OMGKHUB in Moniya, Ibadan. Call +234 805 777 7884, email omgkhubng@gmail.com, view Google Maps location, or submit a message or service request.',
+    title: 'Contact Us | OMGKHUB Ibadan, Nigeria',
+    description: 'Get in touch with OMGKHUB in Ibadan. Call +234 805 777 7884, email omgkhubng@gmail.com, view Google Maps location, or submit a message or service request.',
     canonicalPath: 'contact.html'
   });
   const header = headerPartial('contact');
@@ -1030,7 +1030,7 @@ function buildContact() {
         <a href="index.html">Home</a> <span>/</span> <span>Contact</span>
       </div>
       <h1>Get in touch <em>with us.</em></h1>
-      <p class="page-sub">Call, email, visit our Moniya hub in Ibadan, or send a direct message below. We respond promptly.</p>
+      <p class="page-sub">Call, email, visit our hub in Ibadan, or send a direct message below. We respond promptly.</p>
     </div>
   </section>
 
@@ -1062,7 +1062,7 @@ function buildContact() {
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.4" stroke="currentColor" stroke-width="1.4"/></svg>
           </span>
           <span class="contact-label">Location (Google Maps)</span>
-          <span class="contact-value">Moniya, Ibadan, Nigeria</span>
+          <span class="contact-value">Ibadan, Nigeria</span>
         </a>
 
       </div>
@@ -1176,7 +1176,7 @@ function buildContact() {
 function build404() {
   const head = headPartial({
     title: 'Page Not Found (404) | OMGKHUB Ibadan',
-    description: 'The page you requested could not be found. Return to the homepage or explore OMGKHUB services in Moniya, Ibadan.',
+    description: 'The page you requested could not be found. Return to the homepage or explore OMGKHUB services in Ibadan.',
     canonicalPath: '404.html'
   });
   const header = headerPartial('404');

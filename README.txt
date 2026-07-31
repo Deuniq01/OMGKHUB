@@ -97,4 +97,4 @@ CONTACT DETAILS ON FILE
 --------------------------
 Phone:    +234 805 777 7884
 Email:    omgkhubng@gmail.com
-Location: Moniya, Ibadan, Nigeria
+Location: Ibadan, Nigeria
