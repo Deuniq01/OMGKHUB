@@ -30,27 +30,68 @@ function buildIndex() {
   <section class="hero" id="home" aria-label="Introduction">
     <div class="wrap hero-grid">
       <div>
-        <div class="eyebrow hero-kicker">CAC-Registered / Ibadan, Nigeria</div>
+        <div class="hero-eyebrow">Welcome to <b>OMGKHUB</b></div>
         <h1>
-          <span class="line"><span>Professional Solutions.</span></span>
-          <span class="line"><span>Exceptional Results.</span></span>
+          <span>One Hub.</span>
+          <span class="accent">Endless Solutions.</span>
+          <span class="rule" aria-hidden="true"></span>
         </h1>
-        <p class="hero-sub">
-          Orange Multimedia Global Konsult (OMGKHUB) provides end-to-end corporate branding, high-grade PVC ID card printing, business registrations, ICT training, event management, and express logistics in Ibadan.
+        <div class="hero-tag">Connect <span>&bull;</span> Create <span>&bull;</span> Grow</div>
+        <p class="hero-copy">
+          Your trusted partner for branding, ICT solutions, printing, digital services, consultancy and capacity development, all under one CAC-registered roof in Ibadan.
         </p>
         <div class="hero-actions">
           <a href="services.html" class="btn btn-primary magnetic" data-magnetic>
-            <span>Explore Services</span>
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 18L18 6M18 6H9M18 6V15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>Explore Services</span>
           </a>
-          <button class="btn btn-secondary magnetic" data-magnetic data-open-modal="serviceModal">
-            <span>Request a Quote</span>
-          </button>
+          <a href="process.html" class="hero-play">
+            <span class="hero-play-circle">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+            Learn More
+          </a>
         </div>
       </div>
 
-      <div class="hero-frame" style="position:relative; overflow:hidden; border-radius:8px; border:1px solid var(--line);">
-        <img src="images/image2.jpeg" alt="OMGKHUB Official Brand Workspace and Operations" style="width:100%; height:100%; object-fit:cover;">
+      <div class="hero-visual">
+        <div class="hero-dots" aria-hidden="true"></div>
+        <div class="hero-photo">
+          <img src="images/image2.jpeg" alt="Two OMGKHUB team members wearing branded OMGKHUB t-shirts" loading="eager">
+          <svg class="hero-curve" viewBox="0 0 600 140" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,90 C150,40 300,130 600,60 L600,140 L0,140 Z" fill="var(--ink)"/>
+            <path d="M120,140 C260,70 380,150 600,90 L600,140 Z" fill="var(--orange)"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-quick wrap">
+      <div class="quick-grid reveal">
+        <div class="quick-card">
+          <div class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15.5 3.5l5 5L9 20l-5 1 1-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M13.5 5.5l5 5" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <h3>Branding &amp; Design</h3>
+        </div>
+        <div class="quick-card">
+          <div class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3" y="4.5" width="18" height="12" rx="1.4" stroke="currentColor" stroke-width="1.6"/><path d="M9 20h6M12 16.5V20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></div>
+          <h3>ICT Solutions</h3>
+        </div>
+        <div class="quick-card">
+          <div class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M7 8V3h10v5" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><rect x="3.5" y="8" width="17" height="9" rx="1.5" stroke="currentColor" stroke-width="1.6"/><path d="M7 13h10v8H7z" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <h3>Printing Services</h3>
+        </div>
+        <div class="quick-card">
+          <div class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.5 2.5 4 5.8 4 9s-1.5 6.5-4 9c-2.5-2.5-4-5.8-4-9s1.5-6.5 4-9z" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <h3>Digital Services</h3>
+        </div>
+        <div class="quick-card">
+          <div class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="9" cy="8" r="3" stroke="currentColor" stroke-width="1.6"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" stroke="currentColor" stroke-width="1.6"/><circle cx="17" cy="8" r="2.4" stroke="currentColor" stroke-width="1.6"/><path d="M15.5 14.3c2.6.5 4.5 2.8 4.5 5.7" stroke="currentColor" stroke-width="1.6"/></svg></div>
+          <h3>Consultancy Services</h3>
+        </div>
+        <div class="quick-card">
+          <div class="quick-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 17l5-5 4 4 7-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+          <h3>Capacity Development</h3>
+        </div>
       </div>
     </div>
   </section>
