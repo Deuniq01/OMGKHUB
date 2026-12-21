@@ -7,6 +7,7 @@ const PHONE = '+234 805 777 7884';
 const WHATSAPP = 'https://wa.me/2348057777884';
 const MAPS_URL = 'https://maps.google.com/?q=Ibadan,+Nigeria';
 const SITE_URL = 'https://omgkhub.ng';
+const SHOP_URL = 'https://shop.omgkhub.ng';
 
 function headPartial({ title, description, canonicalPath = 'index.html' }) {
   return `<!doctype html>
@@ -78,6 +79,7 @@ function headerPartial(activeKey = 'home') {
     { key: 'process', label: 'Process', href: 'process.html' },
     { key: 'why-us', label: 'Why Us', href: 'why-us.html' },
     { key: 'work', label: 'Work', href: 'work.html' },
+    { key: 'shop', label: 'Shop', href: SHOP_URL },
     { key: 'contact', label: 'Contact', href: 'contact.html' },
   ];
 
@@ -163,6 +165,7 @@ function footerPartial() {
           <li><a href="process.html">Delivery Process</a></li>
           <li><a href="why-us.html">Why Choose Us</a></li>
           <li><a href="work.html">Portfolio Work</a></li>
+          <li><a href="${SHOP_URL}">OMGKHUB SHOP</a></li>
           <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </div>
@@ -312,5 +315,6 @@ module.exports = {
   PHONE,
   WHATSAPP,
   MAPS_URL,
-  SITE_URL
+  SITE_URL,
+  SHOP_URL
 };

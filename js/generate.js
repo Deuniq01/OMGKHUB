@@ -10,7 +10,8 @@ const {
   EMAIL,
   PHONE,
   WHATSAPP,
-  MAPS_URL
+  MAPS_URL,
+  SHOP_URL
 } = require('./build_partials');
 
 // ==========================================
@@ -157,7 +158,7 @@ function buildIndex() {
           <span class="teaser-num">06</span>
           <h3>Gadgets &amp; Accessories</h3>
           <p>Authentic laptop chargers, USB-C hubs, wireless storage drives, desktop peripherals, and tech accessories for offices and individuals.</p>
-          <a href="services.html#service-06" class="teaser-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+          <a href="${SHOP_URL}" class="teaser-link">Shop Now <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M5 12h14M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
         </div>
 
         <div class="teaser-card">
@@ -558,7 +559,7 @@ function buildServices() {
             <span class="chip">Adapters &amp; Cables</span>
           </div>
           <div style="margin-top:16px;">
-            <button class="btn btn-secondary" data-open-modal="serviceModal">Inquire About Gadgets</button>
+            <a href="${SHOP_URL}" class="btn btn-primary">Shop Now →</a>
           </div>
         </div>
       </div>
